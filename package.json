@@ -1,0 +1,21 @@
+{
+  "name": "chaiwithbackend",
+  "version": "1.0.0",
+  "description": "Basic backend project deploy on server",
+  "keywords": [
+    "chai",
+    "or",
+    "code"
+  ],
+  "license": "ISC",
+  "author": "Umesh Kumar Nishad",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  }
+}
